@@ -1,0 +1,169 @@
+{
+    "app": {
+        "title": "CutEase - Schnittoptimierungs-Tool",
+        "description": "Optimieren Sie den Zuschnitt von Spanplatten, Sperrholz und Plattenmaterialien. Minimieren Sie Verschnitt mit automatischem Nesting-Algorithmus."
+    },
+    "header": {
+        "title": "CutEase",
+        "subtitle": "Plattenschnitt-Optimierer"
+    },
+    "sheet": {
+        "title": "Plattenkonfiguration",
+        "width": "Breite (mm)",
+        "height": "Höhe (mm)",
+        "widthPlaceholder": "z.B. 2800",
+        "heightPlaceholder": "z.B. 2070",
+        "optionsTitle": "Optionen",
+        "guillotine": "Guillotinen-Schnitt",
+        "bladeThickness": "Schnittbreite",
+        "bladeThicknessDisabled": "Die Schnittbreite gilt für Guillotinenschnitte"
+    },
+    "parts": {
+        "title": "Teileliste",
+        "addPart": "Teil hinzufügen",
+        "width": "Breite",
+        "height": "Höhe",
+        "quantity": "Anz.",
+        "actions": "Aktionen",
+        "remove": "Entfernen",
+        "removeGroup": "Gruppe entfernen",
+        "noPartsYet": "Noch keine Teile hinzugefügt. Fügen Sie Teile hinzu, um die Optimierung zu starten.",
+        "totalParts": "Teile gesamt",
+        "sheetNumber": "Platte {{number}}"
+    },
+    "buttons": {
+        "add": "Hinzufügen",
+        "remove": "Entfernen",
+        "rotate": "Drehen",
+        "clear": "Alles löschen",
+        "optimize": "Optimieren",
+        "export": "Exportieren"
+    },
+    "canvas": {
+        "unlockPart": "Fixierung des Teils lösen",
+        "title": "Schnittlayout",
+        "dragToMove": "Ziehen zum Verschieben von Teilen",
+        "clickToRotate": "Klicken zum Drehen",
+        "rotatedManually": "Manuell gedreht",
+        "rotatedLast": "Zuletzt gedrehtes Teil",
+        "emptySheet": "Fügen Sie Teile hinzu, um das Schnittlayout zu sehen"
+    },
+    "language": {
+        "select": "Sprache",
+        "english": "English",
+        "ukrainian": "Українська",
+        "german": "Deutsch",
+        "russian": "Русский",
+        "spanish": "Español"
+    },
+    "seo": {
+        "title": "CutEase - Kostenloser Online-Schnittoptimierer für Plattenmaterialien",
+        "description": "Kostenloses Online-Tool zur Optimierung des Zuschnitts von Sperrholz, Spanplatten und Plattenmaterialien. Automatischer Nesting-Algorithmus minimiert Verschnitt. Unterstützung mehrerer Platten mit Drag & Drop Layout-Editor.",
+        "keywords": "Schnittoptimierung, Plattenschnitt Rechner, Verschnittoptimierung, Sperrholz Schnittplaner, Spanplatten Zuschnitt, Verschnittminimierung, Nesting Software, kostenloses Zuschnitt-Tool"
+    },
+    "seoHeader": {
+        "title": "CutEase – Kostenloser Online-Schnittoptimierer & Schnittlisten-Rechner",
+        "subtitle": "Maximieren Sie Ihre Materialeffizienz",
+        "description": "Hören Sie auf, teure Plattenmaterialien zu verschwenden. CutEase ist ein professionelles Werkzeug zur Optimierung des Plattenzuschnitts, das für Tischler, Heimwerker und Möbelbauer entwickelt wurde. Egal, ob Sie Sperrholz, MDF, Spanplatten, Glas oder Metall schneiden, unser Algorithmus berechnet das effizienteste Schnittlayout, um Abfall zu minimieren und Geld zu sparen."
+    },
+    "seoFooter": {
+        "features": {
+            "title": "Warum CutEase wählen?",
+            "smartNesting": {
+                "title": "Intelligenter Verschachtelungsalgorithmus:",
+                "text": "Generiert automatisch das optimale Schnittmuster, um so viele Teile wie möglich auf Ihre Lagerplatten zu passen."
+            },
+            "customDimensions": {
+                "title": "Unterstützt benutzerdefinierte Abmessungen:",
+                "text": "Geben Sie einfach jede Plattengröße (z. B. Standard 2800 x 2070 mm) und benutzerdefinierte Teileabmessungen in Millimetern ein."
+            },
+            "reduceWaste": {
+                "title": "Materialabfall reduzieren:",
+                "text": "Unsere „Bin Packing“-Technologie stellt sicher, dass Sie jeden Zentimeter Ihres Materials nutzen und die Projektkosten erheblich senken."
+            },
+            "browserBased": {
+                "title": "Browserbasiert:",
+                "text": "Keine Installation erforderlich. Greifen Sie von jedem Gerät aus auf Ihren Schnittlistenoptimierer zu – Desktop, Tablet oder Mobiltelefon."
+            },
+            "projectPlanning": {
+                "title": "Projektplanung:",
+                "text": "Perfekt für den Schrankbau, Kücheneinbau, Garderobenbau und allgemeine Holzarbeiten."
+            }
+        },
+        "howItWorks": {
+            "title": "So optimieren Sie Ihre Schnittliste in 3 Schritten:",
+            "step1": {
+                "title": "Lagerplatten konfigurieren",
+                "text": "Geben Sie die Breite und Höhe Ihres Rohmaterials ein (z. B. Ihre Sperrholz- oder Metallplatte)."
+            },
+            "step2": {
+                "title": "Teile eingeben",
+                "text": "Fügen Sie die Abmessungen und die Menge für jedes Stück hinzu, das Sie schneiden müssen."
+            },
+            "step3": {
+                "title": "Layout generieren",
+                "text": "Klicken Sie zum Optimieren. CutEase visualisiert sofort den besten Weg, um Ihre Platte zu schneiden und Verschnitt zu minimieren."
+            }
+        }
+    },
+    "cutPlan": {
+        "exampleMaterial": "Geschliffene SWISS KRONO Spanplatte, {{dimensions}} mm",
+        "exampleRates": "Epicentr · {{price}} pro unbeschichteter Platte. Richtwert für Kyjiw {{low}}–{{high}} UAH/m.",
+        "loadExample": "Testpreise übernehmen",
+        "meterPrice": "Preis pro Meter",
+        "cutUnit": "Abrechnung des Zuschnitts",
+        "perCut": "Pro Schnitt",
+        "perMeter": "Pro laufendem Meter",
+        "totalCutLength": "Gesamtschnittlänge {{meters}} m",
+        "materialCharge": "Platten {{sheets}} × {{rate}}",
+        "meterCharge": "Zuschnitt {{quantity}} m × {{rate}}",
+        "cutCharge": "Zuschnitt {{quantity}} Schnitte × {{rate}}",
+        "exampleExtraFees": "Kantenanleimen und technisches Besäumen werden separat berechnet.",
+        "manualLayout": "Manuelles Layout",
+        "moveOutOfBounds": "An dieser Position ragt das Teil über die Platte hinaus.",
+        "moveConflict": "An dieser Position überlappt das Teil ein anderes Teil oder es fehlt Platz für die Schnittfuge.",
+        "moveNoPlan": "Für diese Position wurde keine ausführbare Folge gerader Schnitte gefunden.",
+        "title": "Schnittplan",
+        "sheetPrice": "Preis pro Platte",
+        "cutPrice": "Preis pro Schnitt",
+        "prioritizeCuts": "Weniger Schnitte bevorzugen",
+        "priorityHint": "Ohne Häkchen haben weniger Platten, mehr nutzbare Restfläche und danach weniger Reststücke Vorrang.",
+        "mm": "mm",
+        "squareMm": "mm²",
+        "usableOffcut": "Nutzbarer Rest {{dimensions}}",
+        "scrapOffcut": "Kleiner Verschnitt {{dimensions}}",
+        "usableOffcutCount": "Nutzbare Reste {{count}} · ab {{minimum}} × {{minimum}} mm",
+        "scrapOffcutCount": "Kleine Abschnitte {{count}}",
+        "usableOffcutArea": "Nutzbare Restfläche",
+        "scrapAndKerfArea": "Verschnitt und Schnittfuge",
+        "freeArea": "Freie Fläche",
+        "optimizeByPrice": "Nach Kosten optimieren",
+        "objective": {
+            "material": "Material sparen",
+            "cuts": "Wenigste Schnitte",
+            "price": "Niedrigste Kosten"
+        },
+        "explanation": "Verglichen werden die gefundenen Pläne. Ein Schnitt ist ein gerader Sägedurchgang über das gesamte aktuelle Werkstück.",
+        "totals": "Platten {{sheets}} · Schnitte {{cuts}}",
+        "totalCost": "Gesamt {{cost}}",
+        "calculating": "Schnittpläne werden berechnet…",
+        "rotationOutOfBounds": "Nach dem Drehen würde das Teil über den Plattenrand hinausragen.",
+        "rotationConflict": "Nach dem Drehen würde das Teil ein fixiertes Teil überlappen oder zu wenig Platz für den Schnitt lassen.",
+        "rotationNoPlan": "Für diese Drehung wurde kein ausführbarer Schnittplan gefunden.",
+        "noPlan": "Für diese Anordnung wurde kein ausführbarer Guillotinenschnittplan gefunden.",
+        "invalidPosition": "Das Teil liegt außerhalb der Platte oder kollidiert mit einem fixierten Teil."
+    },
+    "sidebar": {
+        "appDescription": "Cutease ist eine Anwendung zur Optimierung des Plattenzuschnitts. Sie generiert optimierte Schnittmuster basierend auf den verfügbaren Lagerplatten durch Verschachtelung der erforderlichen Teile.",
+        "contactEmail": "Kontakt-E-Mail:"
+    },
+    "cookieConsent": {
+        "title": "🍪 Cookie-Einwilligung erforderlich",
+        "description": "Wir verwenden Cookies, um Ihre Erfahrung zu verbessern und den Website-Verkehr zu analysieren. Durch Klicken auf 'Alle akzeptieren' stimmen Sie der Verwendung von Cookies zu.",
+        "localStorageInfo": "⚠️ Ihre Auswahl wird lokal in Ihrem Browser (localStorage) gespeichert, um Ihre Präferenz zu merken.",
+        "acceptAll": "Alle akzeptieren",
+        "rejectAll": "Alle ablehnen",
+        "moreInfo": "Mehr Info",
+        "moreInfoText": "Für detaillierte Informationen über unsere Cookie-Nutzung und Datenschutzpraktiken besuchen Sie bitte unsere Datenschutzrichtlinie-Seite."
+    }
+}

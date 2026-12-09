@@ -1,0 +1,169 @@
+{
+    "app": {
+        "title": "CutEase - Cutting Optimization Tool",
+        "description": "Optimize cutting of particle boards, plywood, and sheet materials. Minimize waste with automatic nesting algorithm."
+    },
+    "header": {
+        "title": "CutEase",
+        "subtitle": "Sheet Cutting Optimizer"
+    },
+    "sheet": {
+        "title": "Sheet Configuration",
+        "width": "Width (mm)",
+        "height": "Height (mm)",
+        "widthPlaceholder": "e.g., 2800",
+        "heightPlaceholder": "e.g., 2070",
+        "optionsTitle": "Options",
+        "guillotine": "Guillotine cut",
+        "bladeThickness": "Cut / blade thickness",
+        "bladeThicknessDisabled": "Blade thickness applies only to guillotine cuts"
+    },
+    "parts": {
+        "title": "Parts List",
+        "addPart": "Add Part",
+        "width": "Width",
+        "height": "Height",
+        "quantity": "Qty",
+        "actions": "Actions",
+        "remove": "Remove",
+        "removeGroup": "Remove Group",
+        "noPartsYet": "No parts added yet. Add parts to start optimization.",
+        "totalParts": "Total parts",
+        "sheetNumber": "Sheet {{number}}"
+    },
+    "buttons": {
+        "add": "Add",
+        "remove": "Remove",
+        "rotate": "Rotate",
+        "clear": "Clear All",
+        "optimize": "Optimize",
+        "export": "Export"
+    },
+    "canvas": {
+        "unlockPart": "Unlock part position",
+        "title": "Cutting Layout",
+        "dragToMove": "Drag to move parts",
+        "clickToRotate": "Click to rotate",
+        "rotatedManually": "Rotated manually",
+        "rotatedLast": "Last part rotated",
+        "emptySheet": "Add parts to see the cutting layout"
+    },
+    "language": {
+        "select": "Language",
+        "english": "English",
+        "ukrainian": "Українська",
+        "german": "Deutsch",
+        "russian": "Русский",
+        "spanish": "Español"
+    },
+    "seo": {
+        "title": "CutEase - Free Online Cutting Optimizer for Sheet Materials",
+        "description": "Free online tool to optimize cutting of plywood, particle board (DSP), and sheet materials. Automatic nesting algorithm minimizes waste. Multi-sheet support with drag & drop layout editor.",
+        "keywords": "cutting optimizer, sheet cutting calculator, panel cutting optimization, plywood cutting planner, DSP cutting tool, waste minimization, nesting software, free cutting tool"
+    },
+    "seoHeader": {
+        "title": "CutEase – Free Online Panel Cutting Optimizer & Cut List Calculator",
+        "subtitle": "Maximize Your Material Efficiency",
+        "description": "Stop wasting expensive sheet materials. CutEase is a professional-grade panel cutting optimization tool designed for carpenters, DIY enthusiasts, and furniture makers. Whether you are cutting plywood, MDF, chipboard, glass, or metal, our algorithm calculates the most efficient cutting layout to minimize waste and save you money."
+    },
+    "seoFooter": {
+        "features": {
+            "title": "Why Choose CutEase?",
+            "smartNesting": {
+                "title": "Smart Nesting Algorithm:",
+                "text": "Automatically generates the optimal cutting pattern to fit as many parts as possible onto your stock sheets."
+            },
+            "customDimensions": {
+                "title": "Supports Custom Dimensions:",
+                "text": "Easily input any sheet size (e.g., standard 2800 x 2070 mm) and custom part dimensions in millimeters."
+            },
+            "reduceWaste": {
+                "title": "Reduce Material Waste:",
+                "text": "Our \"bin packing\" technology ensures you use every inch of your material, significantly lowering project costs."
+            },
+            "browserBased": {
+                "title": "Browser-Based:",
+                "text": "No installation required. Access your cut list optimizer from any device—desktop, tablet, or mobile."
+            },
+            "projectPlanning": {
+                "title": "Project Planning:",
+                "text": "Perfect for cabinet making, kitchen fitting, wardrobe construction, and general woodworking projects."
+            }
+        },
+        "howItWorks": {
+            "title": "How to Optimize Your Cut List in 3 Steps:",
+            "step1": {
+                "title": "Configure Stock Sheets",
+                "text": "Enter the width and height of your raw material (e.g., your plywood or metal sheet)."
+            },
+            "step2": {
+                "title": "Input Your Parts",
+                "text": "Add the dimensions and quantity for every piece you need to cut."
+            },
+            "step3": {
+                "title": "Generate Layout",
+                "text": "Click to optimize. CutEase will instantly visualize the best way to cut your sheet to minimize offcuts."
+            }
+        }
+    },
+    "cutPlan": {
+        "exampleMaterial": "Sanded SWISS KRONO particleboard, {{dimensions}} mm",
+        "exampleRates": "Epicentr {{price}} per uncoated sheet. Kyiv example rate {{low}}–{{high}} UAH/m.",
+        "loadExample": "Use test prices",
+        "meterPrice": "Price per meter",
+        "cutUnit": "Cutting rate basis",
+        "perCut": "Per pass",
+        "perMeter": "Per linear meter",
+        "totalCutLength": "Total cut length {{meters}} m",
+        "materialCharge": "Sheets {{sheets}} × {{rate}}",
+        "meterCharge": "Cutting {{quantity}} m × {{rate}}",
+        "cutCharge": "Cutting {{quantity}} passes × {{rate}}",
+        "exampleExtraFees": "Edgebanding and technical trimming are priced separately.",
+        "manualLayout": "Manual layout",
+        "moveOutOfBounds": "That position would put the part outside the sheet.",
+        "moveConflict": "That position overlaps another part or leaves too little room for the cut.",
+        "moveNoPlan": "No feasible straight-cut sequence was found for that position.",
+        "title": "Cut plan",
+        "sheetPrice": "Price per sheet",
+        "cutPrice": "Price per cut",
+        "prioritizeCuts": "Prioritize fewer cuts",
+        "priorityHint": "When unchecked, use fewer sheets, recover more usable material, then favor fewer offcuts.",
+        "mm": "mm",
+        "squareMm": "mm²",
+        "usableOffcut": "Usable offcut {{dimensions}}",
+        "scrapOffcut": "Small scrap {{dimensions}}",
+        "usableOffcutCount": "Usable offcuts {{count}} · {{minimum}} × {{minimum}} mm or larger",
+        "scrapOffcutCount": "Small scraps {{count}}",
+        "usableOffcutArea": "Usable offcut area",
+        "scrapAndKerfArea": "Scrap and kerf area",
+        "freeArea": "Free area",
+        "optimizeByPrice": "Optimize by cost",
+        "objective": {
+            "material": "Save material",
+            "cuts": "Fewest cuts",
+            "price": "Lowest cost"
+        },
+        "explanation": "Compares the plans found. One cut is one straight pass across the current piece.",
+        "totals": "Sheets {{sheets}} · cuts {{cuts}}",
+        "totalCost": "Total {{cost}}",
+        "calculating": "Calculating cut plans…",
+        "rotationOutOfBounds": "The rotated part would extend beyond the sheet.",
+        "rotationConflict": "The rotated part would overlap a locked part or leave too little room for the cut.",
+        "rotationNoPlan": "No feasible cut plan was found for this rotation.",
+        "noPlan": "No feasible guillotine plan was found for this layout.",
+        "invalidPosition": "The part position is outside the sheet or conflicts with a locked part."
+    },
+    "sidebar": {
+        "appDescription": "Cutease is an application targeted for panel cutting optimization. It generates optimized cutting patterns based on the available stock sheets by nesting the required parts.",
+        "contactEmail": "Contact Email:"
+    },
+    "cookieConsent": {
+        "title": "🍪 Cookie Consent Required",
+        "description": "We use cookies to enhance your experience and analyze our website traffic. By clicking 'Accept All', you consent to our use of cookies.",
+        "localStorageInfo": "⚠️ Your choice will be stored locally in your browser (localStorage) to remember your preference.",
+        "acceptAll": "Accept All",
+        "rejectAll": "Reject All",
+        "moreInfo": "More Info",
+        "moreInfoText": "For detailed information about our cookie usage and privacy practices, please visit our Privacy Policy page."
+    }
+}

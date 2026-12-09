@@ -1,0 +1,169 @@
+{
+    "app": {
+        "title": "CutEase - Herramienta de Optimización de Corte",
+        "description": "Optimice el corte de tableros de partículas, madera contrachapada y materiales en láminas. Minimice el desperdicio con el algoritmo de anidamiento automático."
+    },
+    "header": {
+        "title": "CutEase",
+        "subtitle": "Optimizador de Corte de Láminas"
+    },
+    "sheet": {
+        "title": "Configuración de la Lámina",
+        "width": "Ancho (mm)",
+        "height": "Alto (mm)",
+        "widthPlaceholder": "ej., 2800",
+        "heightPlaceholder": "ej., 2070",
+        "optionsTitle": "Opciones",
+        "guillotine": "Corte de guillotina",
+        "bladeThickness": "Ancho de corte",
+        "bladeThicknessDisabled": "El ancho de corte se aplica a los cortes de guillotina"
+    },
+    "parts": {
+        "title": "Lista de Piezas",
+        "addPart": "Añadir Pieza",
+        "width": "Ancho",
+        "height": "Alto",
+        "quantity": "Cant.",
+        "actions": "Acciones",
+        "remove": "Eliminar",
+        "removeGroup": "Eliminar Grupo",
+        "noPartsYet": "No se han añadido piezas. Añada piezas para comenzar la optimización.",
+        "totalParts": "Total de piezas",
+        "sheetNumber": "Lámina {{number}}"
+    },
+    "buttons": {
+        "add": "Añadir",
+        "remove": "Eliminar",
+        "rotate": "Rotar",
+        "clear": "Borrar Todo",
+        "optimize": "Optimizar",
+        "export": "Exportar"
+    },
+    "canvas": {
+        "unlockPart": "Desfijar la pieza",
+        "title": "Diseño de Corte",
+        "dragToMove": "Arrastre para mover piezas",
+        "clickToRotate": "Haga clic para rotar",
+        "rotatedManually": "Girado manualmente",
+        "rotatedLast": "Última pieza girada",
+        "emptySheet": "Añada piezas para ver el diseño de corte"
+    },
+    "language": {
+        "select": "Idioma",
+        "english": "English",
+        "ukrainian": "Українська",
+        "german": "Deutsch",
+        "russian": "Русский",
+        "spanish": "Español"
+    },
+    "seo": {
+        "title": "CutEase - Optimizador de Corte de Láminas Online Gratuito",
+        "description": "Herramienta online gratuita para optimizar el corte de madera contrachapada, tableros de partículas (DSP) y materiales en láminas. El algoritmo de anidamiento automático minimiza el desperdicio. Soporte para múltiples láminas con editor de diseño de arrastrar y soltar.",
+        "keywords": "optimizador de corte, calculadora de corte de láminas, optimización de corte de paneles, planificador de corte de madera contrachapada, herramienta de corte DSP, minimización de desperdicios, software de anidamiento, herramienta de corte gratuita"
+    },
+    "seoHeader": {
+        "title": "CutEase – Optimizador de Corte de Paneles y Calculadora de Listas de Corte Online Gratuito",
+        "subtitle": "Maximice la Eficiencia de su Material",
+        "description": "Deje de desperdiciar costosos materiales en láminas. CutEase es una herramienta de optimización de corte de paneles de nivel profesional diseñada para carpinteros, entusiastas del bricolaje y fabricantes de muebles. Ya sea que esté cortando madera contrachapada, MDF, aglomerado, vidrio o metal, nuestro algoritmo calcula el diseño de corte más eficiente para minimizar el desperdicio y ahorrarle dinero."
+    },
+    "seoFooter": {
+        "features": {
+            "title": "¿Por qué elegir CutEase?",
+            "smartNesting": {
+                "title": "Algoritmo de Anidamiento Inteligente:",
+                "text": "Genera automáticamente el patrón de corte óptimo para encajar tantas piezas como sea posible en sus láminas de stock."
+            },
+            "customDimensions": {
+                "title": "Soporta Dimensiones Personalizadas:",
+                "text": "Ingrese fácilmente cualquier tamaño de lámina (por ejemplo, estándar 2800 x 2070 mm) y dimensiones de piezas personalizadas en milímetros."
+            },
+            "reduceWaste": {
+                "title": "Reduzca el Desperdicio de Material:",
+                "text": "Nuestra tecnología de \"empaquetado de contenedores\" asegura que utilice cada pulgada de su material, reduciendo significativamente los costos del proyecto."
+            },
+            "browserBased": {
+                "title": "Basado en el Navegador:",
+                "text": "No requiere instalación. Acceda a su optimizador de listas de corte desde cualquier dispositivo: escritorio, tableta o móvil."
+            },
+            "projectPlanning": {
+                "title": "Planificación de Proyectos:",
+                "text": "Perfecto para la fabricación de gabinetes, instalación de cocinas, construcción de armarios y proyectos generales de carpintería."
+            }
+        },
+        "howItWorks": {
+            "title": "Cómo Optimizar su Lista de Corte en 3 Pasos:",
+            "step1": {
+                "title": "Configure las Láminas de Stock",
+                "text": "Ingrese el ancho y la altura de su materia prima (por ejemplo, su lámina de madera contrachapada o metal)."
+            },
+            "step2": {
+                "title": "Ingrese sus Piezas",
+                "text": "Añada las dimensiones y la cantidad para cada pieza que necesite cortar."
+            },
+            "step3": {
+                "title": "Genere el Diseño",
+                "text": "Haga clic para optimizar. CutEase visualizará instantáneamente la mejor manera de cortar su lámina para minimizar los recortes."
+            }
+        }
+    },
+    "cutPlan": {
+        "exampleMaterial": "Tablero de partículas lijado SWISS KRONO, {{dimensions}} mm",
+        "exampleRates": "Epicentr · {{price}} por tablero sin recubrimiento. Referencia de Kiev {{low}}–{{high}} UAH/m.",
+        "loadExample": "Usar precios de prueba",
+        "meterPrice": "Precio por metro",
+        "cutUnit": "Unidad de cobro del corte",
+        "perCut": "Por pasada",
+        "perMeter": "Por metro lineal",
+        "totalCutLength": "Longitud total de corte {{meters}} m",
+        "materialCharge": "Tableros {{sheets}} × {{rate}}",
+        "meterCharge": "Corte {{quantity}} m × {{rate}}",
+        "cutCharge": "Corte {{quantity}} pasadas × {{rate}}",
+        "exampleExtraFees": "El canteado y el recorte técnico se cobran aparte.",
+        "manualLayout": "Distribución manual",
+        "moveOutOfBounds": "En esa posición, la pieza sobresale del tablero.",
+        "moveConflict": "En esa posición, la pieza se solapa con otra o no deja espacio suficiente para el corte.",
+        "moveNoPlan": "No se encontró una secuencia viable de cortes rectos para esa posición.",
+        "title": "Plano de corte",
+        "sheetPrice": "Precio por tablero",
+        "cutPrice": "Precio por corte",
+        "prioritizeCuts": "Priorizar menos cortes",
+        "priorityHint": "Si se desmarca, se priorizan menos tableros, más superficie aprovechable y después menos retales.",
+        "mm": "mm",
+        "squareMm": "mm²",
+        "usableOffcut": "Retal aprovechable {{dimensions}}",
+        "scrapOffcut": "Recorte pequeño {{dimensions}}",
+        "usableOffcutCount": "Retales aprovechables {{count}} · desde {{minimum}} × {{minimum}} mm",
+        "scrapOffcutCount": "Recortes pequeños {{count}}",
+        "usableOffcutArea": "Superficie de retales aprovechables",
+        "scrapAndKerfArea": "Recortes y ancho de corte",
+        "freeArea": "Superficie libre",
+        "optimizeByPrice": "Optimizar por coste",
+        "objective": {
+            "material": "Ahorrar material",
+            "cuts": "Menos cortes",
+            "price": "Menor coste"
+        },
+        "explanation": "Se comparan los planes encontrados. Cada corte es una pasada recta de la sierra de lado a lado de la pieza.",
+        "totals": "Tableros {{sheets}} · cortes {{cuts}}",
+        "totalCost": "Total {{cost}}",
+        "calculating": "Calculando planos de corte…",
+        "rotationOutOfBounds": "La pieza quedaría fuera del tablero al girarla.",
+        "rotationConflict": "Al girar, la pieza se superpondría a una pieza fija o dejaría poco espacio para el corte.",
+        "rotationNoPlan": "No se ha encontrado un plano de corte viable para este giro.",
+        "noPlan": "No se ha encontrado un plano de corte por guillotina viable para esta disposición.",
+        "invalidPosition": "La pieza queda fuera del tablero o se superpone a una pieza fija."
+    },
+    "sidebar": {
+        "appDescription": "Cutease es una aplicación destinada a la optimización del corte de paneles. Genera patrones de corte optimizados basados en las láminas de stock disponibles anidando las piezas requeridas.",
+        "contactEmail": "Email de contacto:"
+    },
+    "cookieConsent": {
+        "title": "🍪 Se Requiere Consentimiento de Cookies",
+        "description": "Usamos cookies para mejorar su experiencia y analizar el tráfico de nuestro sitio web. Al hacer clic en 'Aceptar Todo', usted consiente nuestro uso de cookies.",
+        "localStorageInfo": "⚠️ Su elección se almacenará localmente en su navegador (localStorage) para recordar su preferencia.",
+        "acceptAll": "Aceptar Todo",
+        "rejectAll": "Rechazar Todo",
+        "moreInfo": "Más Info",
+        "moreInfoText": "Para información detallada sobre nuestro uso de cookies y prácticas de privacidad, visite nuestra página de Política de Privacidad."
+    }
+}

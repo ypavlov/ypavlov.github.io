@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  <!-- English (default) -->
+  <url>
+    <loc>https://ypavlov.github.io/CutEase/</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ypavlov.github.io/CutEase/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://ypavlov.github.io/CutEase/ua/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ypavlov.github.io/CutEase/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ypavlov.github.io/CutEase/es/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ypavlov.github.io/CutEase/ru/" />
+  </url>
+  
+  <!-- Ukrainian -->
+  <url>
+    <loc>https://ypavlov.github.io/CutEase/ua/</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ypavlov.github.io/CutEase/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://ypavlov.github.io/CutEase/ua/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ypavlov.github.io/CutEase/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ypavlov.github.io/CutEase/es/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ypavlov.github.io/CutEase/ru/" />
+  </url>
+  
+  <!-- German -->
+  <url>
+    <loc>https://ypavlov.github.io/CutEase/de/</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ypavlov.github.io/CutEase/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://ypavlov.github.io/CutEase/ua/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ypavlov.github.io/CutEase/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ypavlov.github.io/CutEase/es/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ypavlov.github.io/CutEase/ru/" />
+  </url>
+  
+  <!-- Spanish -->
+  <url>
+    <loc>https://ypavlov.github.io/CutEase/es/</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ypavlov.github.io/CutEase/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://ypavlov.github.io/CutEase/ua/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ypavlov.github.io/CutEase/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ypavlov.github.io/CutEase/es/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ypavlov.github.io/CutEase/ru/" />
+  </url>
+  
+  <!-- Russian -->
+  <url>
+    <loc>https://ypavlov.github.io/CutEase/ru/</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ypavlov.github.io/CutEase/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://ypavlov.github.io/CutEase/ua/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ypavlov.github.io/CutEase/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ypavlov.github.io/CutEase/es/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ypavlov.github.io/CutEase/ru/" />
+  </url>
+  
+</urlset>
